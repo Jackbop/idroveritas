@@ -1,0 +1,36 @@
+{
+  "targets": [
+    {
+      "name": "Lago di Bracciano",
+      "type": "bacino_naturale",
+      "active": true,
+      "bbox": [12.10, 42.05, 12.25, 42.18],
+      "report_url": null,
+      "notes": "Caso storico: Acea prelevò acqua durante la siccità del 2017 nonostante i livelli critici."
+    },
+    {
+      "name": "ENI",
+      "type": "azienda",
+      "active": true,
+      "bbox": [13.30, 45.60, 13.55, 45.75],
+      "report_url": "https://www.eni.com/content/dam/eni/global/it/sostenibilita/ENI-Rapporto-di-Sostenibilita-2023.pdf",
+      "notes": "Raffineria di Trieste. Controlla dichiarazioni nel rapporto annuale di sostenibilità."
+    },
+    {
+      "name": "Lago Maggiore",
+      "type": "bacino_naturale",
+      "active": true,
+      "bbox": [8.40, 45.75, 8.80, 46.10],
+      "report_url": null,
+      "notes": "Livelli idrici in calo negli ultimi anni. Nessuna dichiarazione aziendale da confrontare."
+    },
+    {
+      "name": "A2A",
+      "type": "azienda",
+      "active": false,
+      "bbox": [10.10, 45.50, 10.30, 45.70],
+      "report_url": "https://www.a2a.eu/content/dam/a2a/corporate/sostenibilita/rendiconto-non-finanziario-2023.pdf",
+      "notes": "Multiutility con gestione idrica. Attivare quando disponibile report 2024."
+    }
+  ]
+}
