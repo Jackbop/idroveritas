@@ -1,27 +1,29 @@
-# 🌊 IdroVeritas
+🌊 IdroVeritas: Satellite-Powered ESG Water Data Validation
 
-**Giornalismo di precisione algoritmico sull'acqua.**
+Bridge the gap between Corporate Sustainability Reporting and Earth Observation (EO) Data.
 
-IdroVeritas incrocia immagini satellitari reali con i report di sostenibilità delle aziende e calcola un **Water Bullshit Score (0-100)**: quanto quello che dichiarano corrisponde a quello che i dati mostrano.
+IdroVeritas is an open-source framework designed to cross-reference corporate sustainability reports (CSRD/ESG) with real-time Copernicus Sentinel-2 satellite imagery. Using Claude AI for NLP analysis and geospatial data processing, it calculates the Water Transparency Index (WTI): a data-driven metric that measures the alignment between public claims and objective planetary data.
 
-> *"I numeri non sono opinioni. I satelliti non hanno padroni."*
+    "In the era of CSRD, transparency is not an option. We provide the objective ground truth."
 
-## 🚀 Quick Start
+🛠 Core Technology Stack
 
-```bash
-git clone https://github.com/Jackbop/idroveritas.git
-cd idroveritas
-pip install -r requirements.txt# 🌊 IdroVeritas
+    🛰️ Satellite Intelligence: Automated ingestion of Sentinel-2 Multispectral data.
 
-**Giornalismo di precisione algoritmico sull'acqua.**
+    🧠 AI-Driven NLP: Claude API for deep parsing of PDF sustainability reports and KPI extraction.
 
-IdroVeritas incrocia immagini satellitari reali con i report di sostenibilità delle aziende e calcola un **Water Bullshit Score (0-100)**: quanto quello che dichiarano corrisponde a quello che i dati mostrano.
+    📊 Integrity Scoring: A proprietary algorithm that detects discrepancies between reported water consumption and observed environmental impact.
 
-> *"I numeri non sono opinioni. I satelliti non hanno padroni."*
+💼 Enterprise & Professional Services
 
-## 🚀 Quick Start
+While the core engine of IdroVeritas is open-source for transparency, I provide customized audits and high-fidelity reporting for organizations requiring:
 
-```bash
-git clone https://github.com/Jackbop/idroveritas.git
+    Detailed Site-Specific Analysis: Granular monitoring of specific industrial plants or supply chain nodes.
+
+    CSRD Compliance Readiness: Preparing data validation for European regulatory standards.
+
+    Custom Risk Mitigation Reports: Professional PDF documentation for board-level review or stakeholder transparency.
+
+Looking for a professional ESG audit? Contact me on LinkedIn or via Email.
 cd idroveritas
 pip install -r requirements.txt	
